@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0151-reverse-words-in-a-string) |
+| [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0856-score-of-parentheses) |
 | [0917-reverse-only-letters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0917-reverse-only-letters/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [0739-daily-temperatures](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0739-daily-temperatures) |
 | [1202-smallest-string-with-swaps](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1254-number-of-closed-islands](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1254-number-of-closed-islands) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2747-count-zero-request-servers) |
