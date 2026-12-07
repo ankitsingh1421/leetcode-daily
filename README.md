@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2810-faulty-keyboard](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2810-faulty-keyboard/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3330-find-the-original-typed-string-i](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3841-palindromic-path-queries-in-a-tree) |
