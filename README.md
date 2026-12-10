@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2089-find-target-indices-after-sorting-array](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -153,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -330,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2810-faulty-keyboard](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2810-faulty-keyboard/) | Easy |
 | [3360-stone-removal-game](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
