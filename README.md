@@ -229,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0095-unique-binary-search-trees-ii) |
 | [0101-symmetric-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0144-binary-tree-preorder-traversal) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3841-palindromic-path-queries-in-a-tree) |
@@ -261,6 +262,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0095-unique-binary-search-trees-ii) |
 | [0101-symmetric-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0101-symmetric-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0144-binary-tree-preorder-traversal) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 ## Fermat's Little Theorem
 | Problem Name | Difficulty |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1267-count-servers-that-communicate) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1267-count-servers-that-communicate) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1448-count-good-nodes-in-binary-tree/) | Medium |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 | Problem Name | Difficulty |
