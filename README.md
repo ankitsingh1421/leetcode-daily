@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0151-reverse-words-in-a-string) |
+| [0394-decode-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0394-decode-string/) | Medium |
 | [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [0856-score-of-parentheses](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0856-score-of-parentheses) |
 | [0917-reverse-only-letters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0917-reverse-only-letters/) | Easy |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0144-binary-tree-preorder-traversal](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0144-binary-tree-preorder-traversal) |
+| [0394-decode-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0394-decode-string/) | Medium |
 | [0739-daily-temperatures](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0739-daily-temperatures) |
 | [0856-score-of-parentheses](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0856-score-of-parentheses) |
 | [1021-remove-outermost-parentheses](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1021-remove-outermost-parentheses) |
@@ -354,6 +356,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0060-permutation-sequence](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0060-permutation-sequence) |
+| [0394-decode-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0394-decode-string/) | Medium |
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
