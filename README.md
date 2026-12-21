@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0095-unique-binary-search-trees-ii) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/ankitsingh1421/leetcode-daily/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
