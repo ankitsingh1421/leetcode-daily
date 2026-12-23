@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2262-total-appeal-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2409-count-days-spent-together](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2409-count-days-spent-together) |
 | [2810-faulty-keyboard](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2810-faulty-keyboard/) | Easy |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2747-count-zero-request-servers) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
