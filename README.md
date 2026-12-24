@@ -200,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0060-permutation-sequence](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0060-permutation-sequence) |
 | [0089-gray-code](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0089-gray-code) |
+| [0319-bulb-switcher](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0319-bulb-switcher/) | Medium |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1201-ugly-number-iii](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1201-ugly-number-iii/) | Medium |
@@ -477,4 +478,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
