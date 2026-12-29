@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3644-maximum-k-to-sort-a-permutation) |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0089-gray-code](https://github.com/ankitsingh1421/leetcode-daily/tree/master/0089-gray-code) |
 | [0672-bulb-switcher-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/ankitsingh1421/leetcode-daily/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3644-maximum-k-to-sort-a-permutation) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -257,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3665-twisted-mirror-path-count) |
 | [3693-climbing-stairs-ii](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3693-climbing-stairs-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -360,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2076-process-restricted-friend-requests](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2076-process-restricted-friend-requests/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/ankitsingh1421/leetcode-daily/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/ankitsingh1421/leetcode-daily/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 | Problem Name | Difficulty |
@@ -467,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankitsingh1421/leetcode-daily/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -495,4 +500,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](https://github.com/ankitsingh1421/leetcode-daily/tree/main/0319-bulb-switcher/) | Medium |
+## Bitmask
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/ankitsingh1421/leetcode-daily/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 <!---LeetCode Topics End-->
